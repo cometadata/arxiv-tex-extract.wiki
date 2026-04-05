@@ -1,5 +1,3 @@
-# Benchmarking
-
 ## Test Configuration
 
 | Parameter | Value |
